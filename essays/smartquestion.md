@@ -15,7 +15,7 @@ labels:
 
 ## Is there such thing as a stupid question?
 
-Contrary to what you might have been told, there are  actually stupid questions and also unhelpful answers.The desire to learn is not the stupid part, but the inability to search for an answer that is readily available before taking the easy way out is. Here’s what we can do to be smarter about the way we ask questions instead of making things harder for other people and getting unhelpful answers in return.
+Contrary to what you might have been told, there are  actually stupid questions, but also unhelpful answers. The desire to learn is not the stupid part, but the inability to search for an answer that is readily available before taking the easy way out is. Here’s what we can do to be smarter about the way we ask questions instead of making things harder for other people and getting unhelpful answers in return.
 
 ## Where should I ask my questions?
 

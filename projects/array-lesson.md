@@ -4,7 +4,7 @@ type: project
 image: img/battleshipOutput/bs1.png
 title: "ICS 111: Arrays Lesson"
 date: 2026
-published: true
+published: false
 labels:
   - Java
   - Teaching

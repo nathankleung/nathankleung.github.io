@@ -15,7 +15,6 @@ labels:
 
 <img width="400px" class="rounded float-start pe-4" src="../img/design-patterns/design-patterns-thumbnail.png">
 
-# 
 
 <b>Good design is often intentional.</b>
 
@@ -37,7 +36,11 @@ The two main components of design as it applies to software and beyond are funct
 
 ## Function
 
-One of the most important part about designing software is whether it works or not. After all,  the finest coat of paint on a junk car is still going to run like junk. Likewise, nobody will be willing to use your software if it flat out doesn't work.
+One of the most important part about designing software is whether it works or not. 
+
+<img width="300px" class="rounded float-start pe-4" src="../img/design-patterns/function-cogs-transparent.png">
+
+After all, a junk car with the finest coat of paint is still going to run like junk. Similarly, nobody will be willing to use your software if it flat out doesn't work.
 
 Beyond the bare minimum of functioning software is how well it works. We can see this in software design principles such as the coding standards like with ESLint, reusability, standardization, efficiency, and flexibility.
 
@@ -49,4 +52,12 @@ Almost equally as important as function is the form of the software which is to 
 
 The stairs are "functional" but the form does not adequately guide users to that function.
 
-a
+In this same way, the user facing component of software needs to clearly communicate its functions to the user and match its behavior to what can be expected.
+
+Without sufficient form, the software can be unappealing to users or difficult to use effectively which hurts the staying power of the software in its application as well as in its relevance to the users.
+
+## Familiar Patterns
+
+In addition to helping to making the software more efficient, these patters in function and form help in the development process so that collaboration is easier when working with set standards, styles, and not repeating yourself in code through the reuse and modality of the code.
+
+It is the culmination of these decisions and following of design patterns for producing quality, well designed software such that it is familiar to developers as well as the form and functions being familiar to its users.
