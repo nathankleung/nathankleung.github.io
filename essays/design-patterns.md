@@ -49,7 +49,7 @@ Beyond the bare minimum of functioning software is how well it works. We can see
 
 Almost equally as important as function is the form of the software which is to say its appeal beyond core functionality.
 <div style="text-align: center;">
-  <img width="200px" style="display: block" class="rounded float-start pe-4" src="../img/design-patterns/stairs-bad-form.webp">
+  <img width="200px" style="display: block" class="rounded pe-4" src="../img/design-patterns/stairs-bad-form.webp">
 </div>
 The stairs are "functional" but the form does not adequately guide users to that function.
 
