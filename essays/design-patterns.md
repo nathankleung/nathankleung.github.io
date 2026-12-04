@@ -37,8 +37,9 @@ The two main components of design as it applies to software and beyond are funct
 ## Function
 
 One of the most important part about designing software is whether it works or not. 
-
-<img width="300px" style="display: block" class="rounded pe-4" src="../img/design-patterns/function-cogs-transparent.png">
+<div style="text-align: center;">
+  <img width="300px" style="display: block" class="rounded pe-4" src="../img/design-patterns/function-cogs-transparent.png">
+</div>
 
 After all, a junk car with the finest coat of paint is still going to run like junk. Similarly, nobody will be willing to use your software if it flat out doesn't work.
 
@@ -47,9 +48,9 @@ Beyond the bare minimum of functioning software is how well it works. We can see
 ## Form
 
 Almost equally as important as function is the form of the software which is to say its appeal beyond core functionality.
-
-<img width="200px" style="display: block" class="rounded float-start pe-4" src="../img/design-patterns/stairs-bad-form.webp">
-
+<div style="text-align: center;">
+  <img width="200px" style="display: block" class="rounded float-start pe-4" src="../img/design-patterns/stairs-bad-form.webp">
+</div>
 The stairs are "functional" but the form does not adequately guide users to that function.
 
 In this same way, the user facing component of software needs to clearly communicate its functions to the user and match its behavior to what can be expected.
