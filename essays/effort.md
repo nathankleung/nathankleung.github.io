@@ -3,10 +3,11 @@ layout: essay
 type: essay
 title: "All Or Nothing Or Everything Between"
 # All dates must be YYYY-MM-DD format!
-date: 2026-12-02
+date: 2026-12-13
 published: true
 labels:
-  - Programming
+  - Coding
+  - Non-coding
   - Effort Estimation
   - GitHub
 ---
