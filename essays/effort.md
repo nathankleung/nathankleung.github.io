@@ -15,7 +15,7 @@ labels:
 
 # Effort Estimation
 
-When talking about software projects, effort estimation is useful for determining planning out development by knowing what to expect for issue laid out in terms of time, resource use, and attention the team needs to divert. Keeping track of this allows for a better reflection on what has been accomplished so far as well as make better estimates for future issues. In our final project for ICS 314L Software Engineering, <a href="https://github.com/Rate-My-Accessibility/Rate-My-Accessibility-Application" >Rate My Accessibility</a> where we made use of effort estimation, albeit at the end of development.
+When talking about software projects, effort estimation is useful for determining planning out development by knowing what to expect for issue laid out in terms of time, resource use, and attention the team needs to divert. Keeping track of this allows for a better reflection on what has been accomplished so far as well as make better estimates for future issues. In our final project for ICS 314: Software Engineering, <a href="https://github.com/Rate-My-Accessibility/Rate-My-Accessibility-Application" >Rate My Accessibility</a> we made use of effort estimation, albeit at the end of development.
 
 
 
