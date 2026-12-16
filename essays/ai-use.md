@@ -25,7 +25,7 @@ Back in 2022-2023 when publicly available Large Language Models (LLMs) such as C
 
 Except the saved chats from ChatGPT, I did not document all of my usages of AI as a lot of the early use during the course are from the Google Search AI Overview or Copilot inline suggestions.
 
-## Experience quizzes e.g. E18
+## Experience quizzes
 
 For the experience quizzes E49-E54 Digits that made use of the nodejs application template, I used ChatGPT to help debug errors I was getting in the setup process for seeding the Contact users into the database. My initial prompt was "running npm run seed gives this error <code>npm run seed...Node.js v26.10.0</code>" which includes the entire error message from my IDE that I replaced with the ellipses. This helped me because it was able to tell me why the error occurred, how to fix it, and what to check for that deepened my understanding of the issue as well as solve the problem.
 
@@ -45,16 +45,13 @@ For the design patterns essay, I searched about software design patterns to get 
 ## Final project
 
 I made extensive use of AI tools like ChatGPT for my group's final project, <a href="https://github.com/Rate-My-Accessibility/Rate-My-Accessibility-Application" >Rate My Accessibility</a>. In order to create an email verification feature for the site, I did some researching using ChatGPT and Google Search on how to implement it where I eventually settled on using Resend. Using ChatGPT,
-I attached the current (template) files of the project along with the prompt <code> 
-  How can I verify that the emails used to create an account is a @hawaii.edu email as well as send a verification code to create their account using Resend and the app is hosted on Vercel.
-  https://resend.com/docs/send-with-nextjs
-  Custom Domain is:
-  https://www.uhm-rma.com/
-</code>
+I attached the current (template) files of the project along with the prompt,
+
+"How can I verify that the emails used to create an account is a @hawaii.edu email as well as send a verification code to create their account using Resend and the app is hosted on Vercel. https://resend.com/docs/send-with-nextjs Custom Domain is: https://www.uhm-rma.com/"
+
 and 
-<code> 
-  Walk me through setting up vercel and using resend to send out the verification emails using my domain and create a email-template.tsx 
-</code>
+
+"Walk me through setting up vercel and using resend to send out the verification emails using my domain and create a email-template.tsx "
 
 From this, I was guided through setting up the email server through Resend and went back and forth with more prompts to iron out any issues to eventually getting a working solution that is currently on the deployed site. Since I was working with an entirely unfamiliar service and was still a beginner at software engineering, using ChatGPT for this was extremely helpful and I was satisfied with the result.
 
@@ -77,7 +74,7 @@ I don't consider the questions I have asked to to the AI to be considered "smart
 
 ## Coding example e.g. “give an example of using Underscore .pluck”
 
-Same as learning a concept, I used a combination of the function documentation and searching up the name of the function + " examples" to get examples for functional programming. I would use the Google Search AI Overview with a question like <code>javascript reduce() examples</code> to get practical examples for the function. This gave me more use cases for the function that I was able to learn and adapt to my current quiz/homework.
+Same as learning a concept, I used a combination of the function documentation and searching up the name of the function + " examples" to get examples for functional programming. I would use the Google Search AI Overview with a question like "javascript <code>reduce()</code> examples" to get practical examples for the function. This gave me more use cases for the function that I was able to learn and adapt to my current quiz/homework.
 
 ## Explaining code
 
