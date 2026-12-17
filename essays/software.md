@@ -13,7 +13,7 @@ labels:
 ---
 
 <div style="text-align: center;">
-  <img style="display: block; margin: 0 auto" class="rounded pe-4" src="../img/software/screen.jpg">
+  <img width="95%" style="display: block; margin: 0 auto" class="rounded pe-4" src="../img/software/screen.jpg">
 </div>
 
 # Working Together and Software Engineering
@@ -29,7 +29,7 @@ Agile project management is an incremental way to approach development by breaki
 
 My assigned issues were mostly related to setting up new features for user authentication pages with email verification, forgot password functionality, and creating the availability tests. Below is what one of these issues looks like on GitHub:
 <div style="text-align: center;">
-  <img style="display: block; margin: 0 auto" class="rounded pe-4" src="../img/effort/m2-issue.png">
+  <img width="85%" style="display: block; margin: 0 auto" class="rounded pe-4" src="../img/effort/m2-issue.png">
   An issue I worked on
 </div>
 
@@ -40,7 +40,7 @@ By breaking down the project into smaller tasks, it allows for developers like m
 Configuration management has to do with how we manage the project and tools we use such as the database, files structure, version history, settings, and other service providers. Most of this is handled by Git and GitHub that allows for easy collaboration between developers through a shared repository that my group members and myself worked on together. Here's an example of what the GitHub Desktop app looks like for a commit to a branch for this page:
 
 <div style="text-align: center;">
-  <img width="1000px" style="display: block; margin: 0 auto" class="rounded pe-4" src="../img/software/githubDesktop.png">
+  <img width="85%" style="display: block; margin: 0 auto" class="rounded pe-4" src="../img/software/githubDesktop.png">
   GitHub Desktop Screen
 </div>
 
