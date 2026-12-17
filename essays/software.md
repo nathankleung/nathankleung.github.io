@@ -3,13 +3,13 @@ layout: essay
 type: essay
 title: "Solving Practical Problems With Software Engineering"
 # All dates must be YYYY-MM-DD format!
-date: 2026-12-13
+date: 2026-12-16
 published: true
 labels:
   - Software Engineering
   - Agile Project Management
-  - User Interface Frameworks
   - Configuration Management
+  - Open Source Software Development
 ---
 
 <div style="text-align: center;">
