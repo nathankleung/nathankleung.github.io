@@ -13,7 +13,7 @@ labels:
 ---
 
 <div style="text-align: center;">
-  <img width="1000px" style="display: block; margin: 0 auto" class="rounded pe-4" src="../img/software/screen.jpg">
+  <img style="display: block; margin: 0 auto" class="rounded pe-4" src="../img/software/screen.jpg">
 </div>
 
 # Working Together and Software Engineering
@@ -29,7 +29,7 @@ Agile project management is an incremental way to approach development by breaki
 
 My assigned issues were mostly related to setting up new features for user authentication pages with email verification, forgot password functionality, and creating the availability tests. Below is what one of these issues looks like on GitHub:
 <div style="text-align: center;">
-  <img width="1000px" style="display: block; margin: 0 auto" class="rounded pe-4" src="../img/effort/m2-issue.png">
+  <img style="display: block; margin: 0 auto" class="rounded pe-4" src="../img/effort/m2-issue.png">
   An issue I worked on
 </div>
 
