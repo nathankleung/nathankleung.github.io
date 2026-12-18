@@ -21,7 +21,7 @@
   "skills": [
     {
       "name": "Languages and Frameworks",
-      "keywords": [ "C", "C++", "Java", "Javascript", "Python" ]
+      "keywords": [ "C", "C++", "Java", "Javascript", "HTML", "CSS", "Python", "Typescript", "Next.js", "React", "Bootstrap", "Playwright" ]
     },
     {
       "name": "Toolsets/OS",
@@ -60,7 +60,7 @@
       "date": "2024-Present",
       "awarder": "University of Hawaii",
       "summary": "Scholarships awarded to incoming freshmen and continuing students who complete a rigorous high school curriculum with a minimum overall GPA of 3.70+ at a Hawai'i public school."
-    },
+    }
 
   ],
   "references": [
