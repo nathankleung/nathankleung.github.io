@@ -54,6 +54,6 @@ In return for the time and effort of learning the UI Framework, the webpage cont
 
 ## My experience with UI Frameworks
 
-Even though I acknowledge the importance and convenience of UI Frameworks in web development, I still can't deny that learning the tool is still a huge but necessary inconvenience. As a somewhat incompetent web developer, I am still proud of what I was able to build or recreate using these tools and being able to learn new things is a valuable skill to have in the everchanging world of Software Engineering but also in many aspects of life outside of it.
+Even though I acknowledge the importance and convenience of UI Frameworks in web development, I still can't deny that learning the tool is still a huge but necessary inconvenience. As a somewhat incompetent web developer, I am still proud of what I was able to build or recreate using these tools and being able to learn new things is a valuable skill to have in the ever changing world of Software Engineering but also in many aspects of life outside of it.
 
 I still don't like web development and having to deal with organizing all the divs, make nav elements, sectioning the page, and adding the style, but I value the experience of learning these UI Frameworks and how they enable developers to be more efficient in creating the wonderful (and some not as much) webpages that we see and interact with everyday.
