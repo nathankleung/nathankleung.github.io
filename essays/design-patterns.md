@@ -4,7 +4,7 @@ type: essay
 title: "All By Our Design"
 # All dates must be YYYY-MM-DD format!
 date: 2026-12-02
-published: true
+published: false
 labels:
   - Programming
   - Coding Standards

@@ -33,7 +33,7 @@ For my last task of updating the availability tests, I was able to use the rough
 
 ## Did estimating in advance provide any benefit?
 
-The estimation in advance was limited to the effort assigned to the GitHub issue as our team did not make any concrete time estimations in advance. As a result, there are't any advantages to estimating ahead of time for the project as we did not do so. At most, the efort and priority designations on the issue gives the task asignee a better idea of how much time and resources they need to divert to the particular task. For example, I marked the JWT Availability Testing issue as urgent priority and high effort because the implementation of these tests were a required part of the milestone and I had no idea how to do it until starting the particular task. This can be seen in the high estimated hours (not pictured) with most being non-coding since most of the tests were made using AI tools like ChatGPT. Due to the effort and priority I had set, I diverted most of my attention to completing this task before the M2 presentation date that required the completion of this task.
+The estimation in advance was limited to the effort assigned to the GitHub issue as our team did not make any concrete time estimations in advance. As a result, there are't any advantages to estimating ahead of time for the project as we did not do so. At most, the effort and priority designations on the issue gives the task assignee a better idea of how much time and resources they need to divert to the particular task. For example, I marked the JWT Availability Testing issue as urgent priority and high effort because the implementation of these tests were a required part of the milestone and I had no idea how to do it until starting the particular task. This can be seen in the high estimated hours (not pictured) with most being non-coding since most of the tests were made using AI tools like ChatGPT. Due to the effort and priority I had set, I diverted most of my attention to completing this task before the M2 presentation date that required the completion of this task.
 
 <div style="text-align: center;">
   <img width="1000px" style="display: block; margin: 0 auto" class="rounded pe-4" src="../img/effort/m2-issue.png">
@@ -46,7 +46,7 @@ For the reasons mentioned earlier, I think that even the limited amount of effor
 
 ## How did you track your actual effort (tools, method)? 
 
-The actual effort is tracked by my best guess since our team did not have any set plans for effort tracking. The estimated hours are based on a rough estimate of how long I remember the task took with this time being broken down into coding hours and non-coding hours. There was no use of timers, AI tracking tools, or anything of that sort used by myself since I did not consider tracking the time I took working with the code nor tracking the time reasearching or using AI.
+The actual effort is tracked by my best guess since our team did not have any set plans for effort tracking. The estimated hours are based on a rough estimate of how long I remember the task took with this time being broken down into coding hours and non-coding hours. There was no use of timers, AI tracking tools, or anything of that sort used by myself since I did not consider tracking the time I took working with the code nor tracking the time researching or using AI.
 
 ## How accurate do you believe your tracking was?
 
@@ -54,7 +54,7 @@ The tracking is most definitely not very accurate as it comes from a best guess 
 
 ## Reflection: what would you change about your estimation or tracking process next time?
 
-For next time, I would most definitely try to make better effort estimates or even just have an estimate in the first place before starting on the tasks. Additionally, I would make use of some kind of tool to keep track of how long I spend on the tasks and keep them better organized. Something as simple as a timer and spreadsheet to track coding effort and non-coding effort would suffice. By keeping better track of the actual time taken for each task and making effort estimates beforehand can make the development process more ogranized and efficient.
+For next time, I would most definitely try to make better effort estimates or even just have an estimate in the first place before starting on the tasks. Additionally, I would make use of some kind of tool to keep track of how long I spend on the tasks and keep them better organized. Something as simple as a timer and spreadsheet to track coding effort and non-coding effort would suffice. By keeping better track of the actual time taken for each task and making effort estimates beforehand can make the development process more organized and efficient.
 
 ## AI use (if applicable)
 
