@@ -38,16 +38,16 @@ Our team decided on creating an interactive campus map that allows users to loca
 My thanks to my team members:
 <ul>
     <li>
-        Ian for designing the majority of the UI and making all the pages look much nicer than what we had initially as well as implementing the filters.
+        Ian for designing the majority of the UI and making all the pages look much nicer than what we had initially, implementing the filters, and especially for dealing with the Vercel deployment problems.
     </li>
     <li>
-        Maximo for creating the ratings system and getting all of our feature data in the system as well as the list pages.
+        Maximo for creating the ratings system and getting all of our feature data in the system as well as the list pages to view them.
     </li>
     <li>
-        Mace for creating the interactive map, review, and suggestion feature
+        Mace for creating the interactive map, review page, and feature suggestion page.
     </li>
     <li>
-        Donovan for creating our logo, taking photos, and maintaining our project page.
+        Donovan for creating our logo, taking photos, maintaining our project page, and finishing our feedback form.
     </li>
 </ul>
 
